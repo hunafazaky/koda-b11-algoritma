@@ -16,12 +16,11 @@
 ### Deskriptif 
 
 1. Mulai
-2. Tentukan angka (x) yang ingin dicek
-3. Lakukan modulo untuk angka (x) tersebut
-4. Simpan hasilnya (y)
-5. Jika hasil modulo merupakan nol, maka angka (x) tersebut adalah **bilangan genap**
-6. Jika hasil modulo merupakan satu, maka angka (x) tersebut adalah **bilangan ganjil**
-7. Selesai
+2. Masukkan angka yang ingin dicek
+3. Lakukan modulo untuk angka tersebut
+4. Jika hasil modulo merupakan nol, tampilkan **bilangan genap**
+5. Jika hasil modulo merupakan satu, tampilkan **bilangan ganjil**
+6. Selesai
 
 
 ### Flowchart
