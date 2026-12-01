@@ -45,6 +45,21 @@ flowchart LR
 
 ```
 
+### Pseudocode
+
+```
+
+DECLARE X : INTEGER
+INPUT X
+
+IF X MOD 2 = 0 THEN
+  OUTPUT "Genap"
+ELSE
+  OUTPUT "Ganjil"
+ENDIF
+
+```
+
 ## Algoritma Menghitung Luas dan Keliling Lingkaran
 
 ### Deskriptif
