@@ -1,4 +1,6 @@
-# Algoritma Deskriptif Memindahkan Kopi dan Teh
+# Algoritma
+
+## Algoritma Deskriptif Memindahkan Kopi dan Teh
 
 1. Mulai
 2. Siapkan Teh di gelas A
@@ -8,3 +10,13 @@
 6. Tuangkan Teh di gelas A ke gelas B
 7. Tuangkan kopi di gelas C ke gelas A
 8. Selesai 
+
+## Algoritma Menentukan Bilangan Ganjil dan Genap
+
+1. Mulai
+2. Tentukan angka (x) yang ingin dicek
+3. Lakukan pembagian angka (x) tersebut dengan angka 2
+4. Simpan hasilnya (y)
+5. Jika hasil pembagian (y) merupakan bilangan bulat, maka angka (x) tersebut adalah genap
+6. Jika hasil pembagian (y) merupakan bilangan pecahan atau desimal, maka angka (x) tersebut adalah bilangan ganjil
+7. Selesai
