@@ -2,14 +2,57 @@
 
 ## Algoritma Deskriptif Memindahkan Kopi dan Teh
 
+### Deskirptif
+
 1. Mulai
-2. Siapkan Teh di gelas A
-3. Siapkan Kopi di gelas B
-4. Siapkan gelas C
-5. Tuangkan kopi di gelas B ke gelas C
-6. Tuangkan Teh di gelas A ke gelas B
-7. Tuangkan kopi di gelas C ke gelas A
-8. Selesai 
+2. Siapkan gelas berisi Teh
+3. Siapkan gelas berisi Kopi
+4. Siapkan gelas kosong sebagai penyimpanan sementara
+5. Tuangkan kopi ke gelas yang kosong
+6. Tuangkan Teh ke gelas yang sebelumnya berisi Kopi
+7. Tuangkan Kopi ke gelas yang sebelumnya berisi Teh
+8. Selesai
+
+### Flowchart
+
+```mermaid
+
+flowchart RL
+  Start@{shape: circle, label: Start}
+  Proses1@{shape: rect, label: gelas_teh = "teh"}
+  Proses2@{shape: rect, label: gelas_kopi = "kopi"}
+  Proses3@{shape: rect, label: gelas_kosong = ""}
+  Proses4@{shape: rect, label: gelas_kosong = gelas_kopi}
+  Proses5@{shape: rect, label: gelas_kopi = gelas_teh}
+  Proses6@{shape: rect, label: gelas_teh = gelas_kosong}
+  Stop@{shape: dbl-circ, Stop}
+
+  Start ---> Proses1
+  Proses1 ---> Proses2
+  Proses2 ---> Proses3
+  Proses3 ---> Proses4
+  Proses4 ---> Proses5
+  Proses5 ---> Proses5
+  Proses6 ---> Stop
+
+```
+
+### Pseudocode
+
+```
+
+DECLARE gelas_teh : STRING
+DECLARE gelas_kopi : STRING
+DECLARE gelas_kosong : STRING
+
+gelas_teh <- "teh"
+gelas_kopi <- "kopi"
+
+gelas_kosong <- gelas_kopi
+gelas_kopi <- gelas_teh
+gelas_teh <- gelas_kosong
+
+```
 
 ## Algoritma Menentukan Bilangan Ganjil dan Genap
 
@@ -110,6 +153,7 @@ flowchart TB
 ### Pseudocode
 
 ```
+
 DECLARE r : INTEGER
 DECLARE y : INTEGER
 DECLARE pi : REAL
