@@ -49,10 +49,13 @@ flowchart LR
 
 ```
 
-DECLARE X : INTEGER
-INPUT X
+DECLARE x : INTEGER
+DECLARE y : INTEGER
 
-IF X MOD 2 = 0 THEN
+INPUT x
+y <- x MOD 2
+
+IF y = 0 THEN
   OUTPUT "Genap"
 ELSE
   OUTPUT "Ganjil"
@@ -80,8 +83,8 @@ ENDIF
 
 flowchart TB
   Start@{ shape: circle, label: Start}
-  Input1@{ shape: lean-r, label: x}
-  Proses1@{ shape: rect, label: y = x % 7}
+  Input1@{ shape: lean-r, label: r}
+  Proses1@{ shape: rect, label: y = r % 7}
   Cabang1@{ shape: diamond, label: y == 0}
   Proses2@{ shape: rect, label: pi = 22/7}
   Proses3@{ shape: rect, label: pi = 3.14}
@@ -104,4 +107,29 @@ flowchart TB
   Proses5 ---> Hasil3
   Hasil3 ---> Hasil4
   Hasil4 ---> Stop
+```
+
+### Pseudocode
+
+```
+DECLARE r : INTEGER
+DECLARE y : INTEGER
+DECLARE pi : REAL
+DECLARE Luas : REAL
+DECLARE Keliling : REAL
+
+INPUT r
+y <- r MOD 7
+
+IF y = 0 THEN
+  pi <- 22/7
+ELSE
+  pi <- 3.14
+ENDIF
+
+Luas <- pi * r * r
+Keliling <- pi * r * 2
+
+OUTPUT Luas
+OUTPUT Keliling
 ```
