@@ -63,7 +63,7 @@ flowchart LR
 
 ```mermaid
 
-flowchart LR
+flowchart TB
   Start@{ shape: circle, label: Start}
   Input1@{ shape: lean-r, label: x}
   Proses1@{ shape: rect, label: y = x % 7}
@@ -72,6 +72,7 @@ flowchart LR
   Proses3@{ shape: rect, label: pi = 3.14}
   Proses4@{ shape: rect, label: Luas = pi * r * r}
   Proses5@{ shape: rect, label: Keliling = pi * r * 2}
+  Prosesx@{ shape: rect, label: const pi}
   Hasil3@{ shape: lean-r, label: Luas}
   Hasil4@{ shape: lean-r, label: Keliling}
   Stop@{ shape: dbl-circ, label: "Stop" }
@@ -81,12 +82,11 @@ flowchart LR
   Proses1 ---> Cabang1
   Cabang1 -- true --> Proses2
   Cabang1 -- false --> Proses3
-  Proses2 ---> Proses4
-  Proses3 ---> Proses4
-  Proses2 ---> Proses5
-  Proses3 ---> Proses5
-  Proses4 ---> Hasil3
-  Proses5 ---> Hasil4
-  Hasil3 ---> Stop
+  Proses2 ---> Prosesx
+  Proses3 ---> Prosesx
+  Prosesx ---> Proses4
+  Proses4 ---> Proses5
+  Proses5 ---> Hasil3
+  Hasil3 ---> Hasil4
   Hasil4 ---> Stop
 ```
