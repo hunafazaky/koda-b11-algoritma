@@ -33,8 +33,8 @@
       Input1@{ shape: lean-r, label: Nomor x}
       Proses1@{ shape: rectangle, label: y = x % 2}
       Cabang1@{ shape: diamond, label: y == 0}
-      Hasil1@{ shape: rectangle, label: Genap}
-      Hasil2@{ shape: rectangle, label: Ganjil}
+      Hasil1@{ shape: lean-r, label: Genap}
+      Hasil2@{ shape: lean-r, label: Ganjil}
       Stop@{ shape: dbl-circ, label: "Stop" }
 
       Start ---> Input1
