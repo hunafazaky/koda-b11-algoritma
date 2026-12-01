@@ -17,7 +17,7 @@
 
 ```mermaid
 
-flowchart RL
+flowchart LR
   Start@{shape: circle, label: Start}
   Proses1@{shape: rect, label: gelas_teh = "teh"}
   Proses2@{shape: rect, label: gelas_kopi = "kopi"}
@@ -32,7 +32,7 @@ flowchart RL
   Proses2 ---> Proses3
   Proses3 ---> Proses4
   Proses4 ---> Proses5
-  Proses5 ---> Proses5
+  Proses5 ---> Proses6
   Proses6 ---> Stop
 
 ```
