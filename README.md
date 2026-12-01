@@ -20,3 +20,15 @@
 5. Jika hasil pembagian (y) merupakan bilangan bulat, maka angka (x) tersebut adalah **bilangan genap**
 6. Jika hasil pembagian (y) merupakan bilangan pecahan atau desimal, maka angka (x) tersebut adalah **bilangan ganjil**
 7. Selesai
+
+## Algoritma Menghitung Luas dan Keliling Lingkaran
+
+1. Mulai
+2. Masukkan nilai jari-jari lingkaran
+3. Jika nilai jari-jari habis dibagi angka 7, gunakan nilai pi sebesar 22/7
+4. Selain itu, gunakan nilai pi sebesar 3.14
+5. Kuadratkan nilai jari-jari, lalu kalikan dengan nilai pi
+6. Tampilkan hasilnya sebagai **Luas Lingkaran**
+7. Kalikan nilai jari-jari dengan angka 2, lalu kalikan dengan nilai pi
+8. Tampilkan hasilnya sebagai **Keliling Lingkaran**
+9. Selesai
