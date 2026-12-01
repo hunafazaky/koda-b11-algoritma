@@ -22,9 +22,9 @@ flowchart LR
   Proses1@{shape: rect, label: gelas_teh = "teh"}
   Proses2@{shape: rect, label: gelas_kopi = "kopi"}
   Proses3@{shape: rect, label: gelas_kosong = ""}
-  Proses4@{shape: rect, label: gelas_kosong = gelas_kopi, gelas_kopi = ""}
-  Proses5@{shape: rect, label: gelas_kopi = gelas_teh, gelas_teh = ""}
-  Proses6@{shape: rect, label: gelas_teh = gelas_kosong, gelas_kosong = ""}
+  Proses4@{shape: rect, label: gelas_kosong = gelas_kopi}
+  Proses5@{shape: rect, label: gelas_kopi = gelas_teh}
+  Proses6@{shape: rect, label: gelas_teh = gelas_kosong}
   Stop@{shape: dbl-circ, Stop}
 
   Start ---> Proses1
@@ -51,7 +51,6 @@ gelas_kopi <- "kopi"
 gelas_kosong <- gelas_kopi
 gelas_kopi <- gelas_teh
 gelas_teh <- gelas_kosong
-gelas_kosong <- ""
 
 ```
 
