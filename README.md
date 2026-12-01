@@ -13,6 +13,8 @@
 
 ## Algoritma Menentukan Bilangan Ganjil dan Genap
 
+### Deskriptif 
+
 1. Mulai
 2. Tentukan angka (x) yang ingin dicek
 3. Lakukan pembagian angka (x) tersebut dengan angka 2
@@ -20,6 +22,30 @@
 5. Jika hasil pembagian (y) merupakan bilangan bulat, maka angka (x) tersebut adalah **bilangan genap**
 6. Jika hasil pembagian (y) merupakan bilangan pecahan atau desimal, maka angka (x) tersebut adalah **bilangan ganjil**
 7. Selesai
+
+
+### Flowchart
+
+```mermaid
+
+  flowchart LR
+      Start@{ shape: circle, label: Start}
+      Input1@{ shape: lean-r, label: Masukkan nomor x}
+      Proses1@{ shape: rectangle, label: y = x % 2}
+      Cabang1@{ shape: diamond, label: y == 0}
+      Hasil1@{ shape: rectangle, label: Genap}
+      Hasil2@{ shape: rectangle, label: Ganjil}
+      Stop@{ shape: dbl-circ, label: "Stop" }
+
+      Start ---> Input1
+      Input1 ---> Proses1
+      Proses1 ---> Cabang1
+      Cabang1 -- true --> Hasil1
+      Cabang1 -- false --> Hasil2
+      Hasil1 ---> Stop
+      Hasil2 ---> Stop
+
+```
 
 ## Algoritma Menghitung Luas dan Keliling Lingkaran
 
