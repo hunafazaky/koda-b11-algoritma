@@ -22,31 +22,32 @@
 5. Jika hasil modulo merupakan satu, tampilkan **bilangan ganjil**
 6. Selesai
 
-
 ### Flowchart
 
 ```mermaid
 
-  flowchart LR
-      Start@{ shape: circle, label: Start}
-      Input1@{ shape: lean-r, label: x}
-      Proses1@{ shape: rectangle, label: y = x % 2}
-      Cabang1@{ shape: diamond, label: y == 0}
-      Hasil1@{ shape: lean-r, label: Genap}
-      Hasil2@{ shape: lean-r, label: Ganjil}
-      Stop@{ shape: dbl-circ, label: "Stop" }
+flowchart LR
+  Start@{ shape: circle, label: Start}
+  Input1@{ shape: lean-r, label: x}
+  Proses1@{ shape: rectangle, label: y = x % 2}
+  Cabang1@{ shape: diamond, label: y == 0}
+  Hasil1@{ shape: lean-r, label: Genap}
+  Hasil2@{ shape: lean-r, label: Ganjil}
+  Stop@{ shape: dbl-circ, label: "Stop" }
 
-      Start ---> Input1
-      Input1 ---> Proses1
-      Proses1 ---> Cabang1
-      Cabang1 -- true --> Hasil1
-      Cabang1 -- false --> Hasil2
-      Hasil1 ---> Stop
-      Hasil2 ---> Stop
+  Start ---> Input1
+  Input1 ---> Proses1
+  Proses1 ---> Cabang1
+  Cabang1 -- true --> Hasil1
+  Cabang1 -- false --> Hasil2
+  Hasil1 ---> Stop
+  Hasil2 ---> Stop
 
 ```
 
 ## Algoritma Menghitung Luas dan Keliling Lingkaran
+
+### Deskriptif
 
 1. Mulai
 2. Masukkan nilai jari-jari lingkaran
@@ -57,3 +58,35 @@
 7. Kalikan nilai jari-jari dengan angka 2, lalu kalikan dengan nilai pi
 8. Tampilkan hasilnya sebagai **Keliling Lingkaran**
 9. Selesai
+
+### Flowchart
+
+```mermaid
+
+flowchart LR
+  Start@{ shape: circle, label: Start}
+  Input1@{ shape: lean-r, label: x}
+  Proses1@{ shape: rect, label: y = x % 7}
+  Cabang1@{ shape: diamond, label: y == 0}
+  Proses2@{ shape: rect, label: pi = 22/7}
+  Proses3@{ shape: rect, label: pi = 3.14}
+  Proses4@{ shape: rect, label: Luas = pi * r * r}
+  Proses5@{ shape: rect, label: Keliling = pi * r * 2}
+  Hasil3@{ shape: lean-r, label: Luas}
+  Hasil4@{ shape: lean-r, label: Keliling}
+  Stop@{ shape: dbl-circ, label: "Stop" }
+
+  Start ---> Input1
+  Input1 ---> Proses1
+  Proses1 ---> Cabang1
+  Cabang1 -- true --> Proses2
+  Cabang1 -- false --> Proses3
+  Proses2 ---> Proses4
+  Proses3 ---> Proses4
+  Proses2 ---> Proses5
+  Proses3 ---> Proses5
+  Proses4 ---> Hasil3
+  Proses5 ---> Hasil4
+  Hasil3 ---> Stop
+  Hasil4 ---> Stop
+```
