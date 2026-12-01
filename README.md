@@ -30,7 +30,7 @@
 
   flowchart LR
       Start@{ shape: circle, label: Start}
-      Input1@{ shape: lean-r, label: Masukkan nomor x}
+      Input1@{ shape: lean-r, label: Nomor x}
       Proses1@{ shape: rectangle, label: y = x % 2}
       Cabang1@{ shape: diamond, label: y == 0}
       Hasil1@{ shape: rectangle, label: Genap}
