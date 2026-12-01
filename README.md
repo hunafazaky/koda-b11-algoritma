@@ -17,10 +17,10 @@
 
 1. Mulai
 2. Tentukan angka (x) yang ingin dicek
-3. Lakukan pembagian angka (x) tersebut dengan angka 2
+3. Lakukan modulo untuk angka (x) tersebut
 4. Simpan hasilnya (y)
-5. Jika hasil pembagian (y) merupakan bilangan bulat, maka angka (x) tersebut adalah **bilangan genap**
-6. Jika hasil pembagian (y) merupakan bilangan pecahan atau desimal, maka angka (x) tersebut adalah **bilangan ganjil**
+5. Jika hasil modulo merupakan nol, maka angka (x) tersebut adalah **bilangan genap**
+6. Jika hasil modulo merupakan satu, maka angka (x) tersebut adalah **bilangan ganjil**
 7. Selesai
 
 
