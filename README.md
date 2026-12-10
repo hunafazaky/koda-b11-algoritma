@@ -19,12 +19,12 @@
 
 flowchart LR
   Start@{shape: circle, label: Start}
-  Proses1@{shape: rect, label: gelas_teh = "teh"}
-  Proses2@{shape: rect, label: gelas_kopi = "kopi"}
-  Proses3@{shape: rect, label: gelas_kosong = ""}
-  Proses4@{shape: rect, label: gelas_kosong = gelas_kopi}
-  Proses5@{shape: rect, label: gelas_kopi = gelas_teh}
-  Proses6@{shape: rect, label: gelas_teh = gelas_kosong}
+  Proses1@{shape: rect, label: glassOfTea = "tea"}
+  Proses2@{shape: rect, label: glassOfCoffee = "coffee"}
+  Proses3@{shape: rect, label: emptyGlass = ""}
+  Proses4@{shape: rect, label: emptyGlass = glassOfCoffee}
+  Proses5@{shape: rect, label: glassOfCoffee = glassOfTea}
+  Proses6@{shape: rect, label: glassOfTea = emptyGlass}
   Stop@{shape: dbl-circ, Stop}
 
   Start ---> Proses1
@@ -41,22 +41,22 @@ flowchart LR
 
 ```
 
-DECLARE gelas_teh : STRING
-DECLARE gelas_kopi : STRING
-DECLARE gelas_kosong : STRING
+DECLARE glassOfTea : STRING
+DECLARE glassOfCoffee : STRING
+DECLARE emptyGlass : STRING
 
-gelas_teh <- "teh"
-gelas_kopi <- "kopi"
+glassOfTea <- "tea"
+glassOfCoffee <- "coffee"
 
-gelas_kosong <- gelas_kopi
-gelas_kopi <- gelas_teh
-gelas_teh <- gelas_kosong
+emptyGlass <- glassOfCoffee
+glassOfCoffee <- glassOfTea
+glassOfTea <- emptyGlass
 
 ```
 
 ## Algoritma Menentukan Bilangan Ganjil dan Genap
 
-### Deskriptif 
+### Deskriptif
 
 1. Mulai
 2. Masukkan angka yang ingin dicek
@@ -74,8 +74,8 @@ flowchart LR
   Input1@{ shape: lean-r, label: x}
   Proses1@{ shape: rectangle, label: y = x % 2}
   Cabang1@{ shape: diamond, label: y == 0}
-  Hasil1@{ shape: lean-r, label: Genap}
-  Hasil2@{ shape: lean-r, label: Ganjil}
+  Hasil1@{ shape: lean-r, label: Even}
+  Hasil2@{ shape: lean-r, label: Odd}
   Stop@{ shape: dbl-circ, label: "Stop" }
 
   Start ---> Input1
@@ -99,9 +99,9 @@ INPUT x
 y <- x MOD 2
 
 IF y = 0 THEN
-  OUTPUT "Genap"
+  OUTPUT "Even"
 ELSE
-  OUTPUT "Ganjil"
+  OUTPUT "Odd"
 ENDIF
 
 ```
@@ -126,15 +126,15 @@ ENDIF
 
 flowchart TB
   Start@{ shape: circle, label: Start}
-  Input1@{ shape: lean-r, label: r}
-  Proses1@{ shape: rect, label: y = r % 7}
+  Input1@{ shape: lean-r, label: radius}
+  Proses1@{ shape: rect, label: y = radius % 7}
   Cabang1@{ shape: diamond, label: y == 0}
   Proses2@{ shape: rect, label: pi = 22/7}
   Proses3@{ shape: rect, label: pi = 3.14}
-  Proses4@{ shape: rect, label: Luas = pi * r * r}
-  Proses5@{ shape: rect, label: Keliling = pi * r * 2}
-  Hasil3@{ shape: lean-r, label: Luas}
-  Hasil4@{ shape: lean-r, label: Keliling}
+  Proses4@{ shape: rect, label: Area = pi * radius * radius}
+  Proses5@{ shape: rect, label: Circumference = pi * radius * 2}
+  Hasil3@{ shape: lean-r, label: Area}
+  Hasil4@{ shape: lean-r, label: Circumference}
   Stop@{ shape: dbl-circ, label: "Stop" }
 
   Start ---> Input1
@@ -154,14 +154,14 @@ flowchart TB
 
 ```
 
-DECLARE r : INTEGER
+DECLARE radius : INTEGER
 DECLARE y : INTEGER
 DECLARE pi : REAL
-DECLARE Luas : REAL
-DECLARE Keliling : REAL
+DECLARE Area : REAL
+DECLARE Circumference : REAL
 
-INPUT r
-y <- r MOD 7
+INPUT radius
+y <- radius MOD 7
 
 IF y = 0 THEN
   pi <- 22/7
@@ -169,9 +169,9 @@ ELSE
   pi <- 3.14
 ENDIF
 
-Luas <- pi * r * r
-Keliling <- pi * r * 2
+Area <- pi * r * r
+Circumference <- pi * r * 2
 
-OUTPUT Luas
-OUTPUT Keliling
+OUTPUT Area
+OUTPUT Circumference
 ```
